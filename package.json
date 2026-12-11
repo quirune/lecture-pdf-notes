@@ -1,0 +1,1 @@
+{"name":"lecture-pdf-notes","version":"0.1.0","private":true,"scripts":{"build":"node build.mjs","test":"node --check portable.js && node --check build.mjs"},"dependencies":{"pdfjs-dist":"3.11.174","katex":"0.16.22"}}
